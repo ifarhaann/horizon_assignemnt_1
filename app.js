@@ -36,7 +36,14 @@ btnDivide.addEventListener("click", function () {
   operator = "÷";
   currentInput = "";
 });
-
+const btnPercent = document.getElementById("btn-percent");
+btnPercent.addEventListener("click", function () {
+  result.textContent="mat kar lala"
+});
+const btnSign = document.getElementById("btn-sign");
+btnSign.addEventListener("click", function () {
+  result.textContent="mat kar lala"
+});
 const btnEquals = document.getElementById("btn-equals");
 btnEquals.addEventListener("click", function () {
   let num1 = Number(firstNum);
